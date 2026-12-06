@@ -1,0 +1,1 @@
+gcc -g -I. ./slice.c  -o slice
